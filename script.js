@@ -1,5 +1,5 @@
 // script.js
-// Full JavaScript for the Happy Birthday Sadia website.
+// Full JavaScript for the Happy Birthday Raisa website.
 // Keep this file in the same folder as index.html and style.css.
 
 (() => {
@@ -24,8 +24,8 @@
   // =========================================================
 
   const DEFAULTS = {
-    name: "Sadia",
-    signature: "Bishal",
+    name: "Raisa",
+    signature: "Arafat",
     date: ""
   };
 
